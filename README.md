@@ -17,7 +17,7 @@ cuidando tanto la lógica del sistema como la experiencia de uso.
 
 ➯ Mi foco actual está en consolidar arquitectura **full-stack**, buenas prácticas de testing y diseño de interfaces, además de seguir profundizando en **Java** y **SQL**.
 
-### Conectemos:
+### Contáctame:
 
 ➯ Si crees que puedo ayudarte en lo que necesites, contactame de la siguiente manera
 
