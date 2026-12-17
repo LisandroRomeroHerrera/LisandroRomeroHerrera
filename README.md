@@ -24,7 +24,7 @@ cuidando tanto la lógica del sistema como la experiencia de uso.
 [![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lisandroromeroh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lisandro-romero-herrera-267519310/)
 
-### Lenguajes y Herramientas que se Usar:
+### Lenguajes y Herramientas que se usar:
 
 #### ➯ Backend & Bases de Datos
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
