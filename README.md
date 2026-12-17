@@ -14,6 +14,7 @@
 cuidando tanto la lógica del sistema como la experiencia de uso.
 
 ➯ Actualmente trabajo en **GestaPro**, una plataforma de gestión y comercio electrónico desarrollada con **React, TypeScript, Spring Boot y PostgreSQL**.
+
 ➯ Mi foco actual está en consolidar arquitectura **full-stack**, buenas prácticas de testing y diseño de interfaces, además de seguir profundizando en **Java** y **SQL**.
 
 ### Conectemos:
